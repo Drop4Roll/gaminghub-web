@@ -1,0 +1,13 @@
+function loadTop10(){
+ const data=[{nombre:"RTX 4070 Ti SUPER",img:"https://via.placeholder.com/240",rating:"⭐4.8",reviews:3142,precio:"799€",amazon:"#",mm:"#",pccomp:"#"}];
+ let p=data[0];
+ document.getElementById('top10').innerHTML=`<div class='card'><div class='container'>
+ <img src="${p.img}">
+ <div><h2>🥇 ${p.nombre}</h2>
+ <p>${p.rating} — ${p.reviews} valoraciones</p>
+ <p><strong>${p.precio}</strong></p>
+ <a class='btn' href='${p.amazon}'>Amazon</a>
+ <a class='btn' href='${p.mm}'>MediaMarkt</a>
+ <a class='btn' href='${p.pccomp}'>PcComponentes</a>
+ </div></div></div>`;
+}
